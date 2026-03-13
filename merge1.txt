@@ -1,2 +1,4 @@
 first line in merge1.txt
 second file from main branch
+second line in merge1.txt using branch-b
+
