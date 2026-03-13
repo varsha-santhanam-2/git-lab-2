@@ -1,1 +1,2 @@
 first line in merge1.txt
+second file from main branch
